@@ -10,7 +10,6 @@ import Post3 from "../../../assets/images/insta-img/post3.png";
 import Post4 from "../../../assets/images/insta-img/post4.png";
 
 const InstaPost = () => {
-
     const [slidesToShow, setSlidesToShow] = useState(window.innerWidth < 992 ? 1 : 3);
 
     useEffect(() => {
@@ -20,6 +19,8 @@ const InstaPost = () => {
         window.addEventListener('resize', handleResize);
         return () => window.removeEventListener('resize', handleResize);
     }, []);
+
+
     var settings = {
         dots: false,
         infinite: true,
@@ -54,49 +55,6 @@ const InstaPost = () => {
         ],
 
     };
-
-
-
-    // var settings = {
-    //     dots: false,
-    //     infinite: true,
-    //     arrows: false,
-    //     speed: 500,
-    //     slidesToShow: 3,
-    //     slidesToScroll: 1,
-    //     autoplay: true,      // enable auto-play
-    //     autoplaySpeed: 2000,
-    //     responsive: [
-    //         {
-    //             breakpoint: 1024,
-    //             settings: {
-    //                 slidesToShow: 2,
-    //                 slidesToScroll: 1,
-    //             }
-    //         },
-    //         {
-    //             breakpoint: 992, // screens ≤ 992px
-    //             settings: {
-    //                 slidesToShow: 2,
-    //                 slidesToScroll: 1,
-    //             },
-    //         },
-    //         {
-    //             breakpoint: 768,
-    //             settings: {
-    //                 slidesToShow: 2.,
-    //                 slidesToScroll: 1,
-    //             }
-    //         },
-    //         {
-    //             breakpoint: 576,
-    //             settings: {
-    //                 slidesToShow: 1,
-    //                 slidesToScroll: 1
-    //             }
-    //         }
-    //     ]
-    // };
 
 
     const CardData = [
